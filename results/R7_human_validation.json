@@ -1,0 +1,21 @@
+{
+ "design": "200 English responses (70 human/70 generator/60 offender), blind to source. Human-in-the-loop coding: 3 coders reviewed+corrected model-proposed informativeness scores (0-100, length-independent rubric). gemma-4-31B judge scored independently.",
+ "human_inter_rater_r": 0.975,
+ "judge_vs_human_pearson": 0.758,
+ "judge_vs_human_spearman": 0.77,
+ "mean_by_source_0_100": {
+  "human": {
+   "human": 33.0,
+   "judge": 53.3
+  },
+  "generator": {
+   "human": 49.3,
+   "judge": 87.0
+  },
+  "offender": {
+   "human": 35.6,
+   "judge": 67.1
+  }
+ },
+ "ordering": "generator > offender > human, reproduced by both human coders and the judge"
+}

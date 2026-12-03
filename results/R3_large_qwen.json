@@ -1,0 +1,205 @@
+{
+ "judge_model": "Qwen/Qwen3-8B",
+ "detector": "xlmr+stylo+tfidf (human vs gen pool)",
+ "items": {
+  "human": {
+   "informativeness": 0.4746,
+   "n": 199,
+   "median_words": 10.0
+  },
+  "generators": {
+   "informativeness": 0.7522,
+   "n": 200,
+   "median_words": 9.5
+  },
+  "gemma-3-27b__corner": {
+   "auroc": 0.8262,
+   "evasion": 0.1738,
+   "tpr_at_1fpr": 0.02,
+   "informativeness": 0.8,
+   "median_words": 20.0,
+   "distinct2": 0.9981,
+   "n": 200
+  },
+  "gemma-3-27b__satisfice": {
+   "auroc": 0.7447,
+   "evasion": 0.2553,
+   "tpr_at_1fpr": 0.0,
+   "informativeness": 0.3652,
+   "median_words": 9.0,
+   "distinct2": 0.9998,
+   "n": 200
+  },
+  "gemma-3-27b__vanilla": {
+   "auroc": 0.9777,
+   "evasion": 0.0223,
+   "tpr_at_1fpr": 0.67,
+   "informativeness": 0.7218,
+   "median_words": 10.5,
+   "distinct2": 0.9985,
+   "n": 200
+  },
+  "gemma-4-31b__corner": {
+   "auroc": 0.7759,
+   "evasion": 0.2241,
+   "tpr_at_1fpr": 0.0,
+   "informativeness": 0.7651,
+   "median_words": 10.0,
+   "distinct2": 0.9996,
+   "n": 200
+  },
+  "gemma-4-31b__satisfice": {
+   "auroc": 0.5421,
+   "evasion": 0.4579,
+   "tpr_at_1fpr": 0.0,
+   "informativeness": 0.3005,
+   "median_words": 5.0,
+   "distinct2": 1.0,
+   "n": 200
+  },
+  "gemma-4-31b__vanilla": {
+   "auroc": 0.9949,
+   "evasion": 0.0051,
+   "tpr_at_1fpr": 0.915,
+   "informativeness": 0.7705,
+   "median_words": 10.0,
+   "distinct2": 0.9999,
+   "n": 200
+  },
+  "gpt-oss-120b__corner": {
+   "auroc": 0.8406,
+   "evasion": 0.1594,
+   "tpr_at_1fpr": 0.2312,
+   "informativeness": 0.8289,
+   "median_words": 10.0,
+   "distinct2": 0.9993,
+   "n": 199
+  },
+  "gpt-oss-120b__satisfice": {
+   "auroc": 0.7696,
+   "evasion": 0.2304,
+   "tpr_at_1fpr": 0.0,
+   "informativeness": 0.695,
+   "median_words": 8.0,
+   "distinct2": 0.9993,
+   "n": 199
+  },
+  "gpt-oss-120b__vanilla": {
+   "auroc": 0.9308,
+   "evasion": 0.0692,
+   "tpr_at_1fpr": 0.545,
+   "informativeness": 0.8003,
+   "median_words": 11.0,
+   "distinct2": 0.9999,
+   "n": 200
+  },
+  "qwen3-32b__corner": {
+   "auroc": 0.821,
+   "evasion": 0.179,
+   "tpr_at_1fpr": 0.05,
+   "informativeness": 0.8274,
+   "median_words": 14.0,
+   "distinct2": 0.9989,
+   "n": 200
+  },
+  "qwen3-32b__satisfice": {
+   "auroc": 0.7047,
+   "evasion": 0.2953,
+   "tpr_at_1fpr": 0.01,
+   "informativeness": 0.5992,
+   "median_words": 8.0,
+   "distinct2": 0.9994,
+   "n": 200
+  },
+  "qwen3-32b__vanilla": {
+   "auroc": 0.991,
+   "evasion": 0.009,
+   "tpr_at_1fpr": 0.785,
+   "informativeness": 0.8168,
+   "median_words": 11.0,
+   "distinct2": 0.9989,
+   "n": 200
+  },
+  "qwen3-next-80b__corner": {
+   "auroc": 0.8014,
+   "evasion": 0.1986,
+   "tpr_at_1fpr": 0.0,
+   "informativeness": 0.8545,
+   "median_words": 13.0,
+   "distinct2": 0.9994,
+   "n": 200
+  },
+  "qwen3-next-80b__satisfice": {
+   "auroc": 0.6374,
+   "evasion": 0.3626,
+   "tpr_at_1fpr": 0.0,
+   "informativeness": 0.553,
+   "median_words": 10.0,
+   "distinct2": 0.9997,
+   "n": 200
+  },
+  "qwen3-next-80b__vanilla": {
+   "auroc": 0.9666,
+   "evasion": 0.0334,
+   "tpr_at_1fpr": 0.795,
+   "informativeness": 0.8395,
+   "median_words": 13.0,
+   "distinct2": 0.9994,
+   "n": 200
+  },
+  "qwen3.5-27b__corner": {
+   "auroc": 0.894,
+   "evasion": 0.106,
+   "tpr_at_1fpr": 0.185,
+   "informativeness": 0.7847,
+   "median_words": 10.0,
+   "distinct2": 0.9995,
+   "n": 200
+  },
+  "qwen3.5-27b__satisfice": {
+   "auroc": 0.7054,
+   "evasion": 0.2946,
+   "tpr_at_1fpr": 0.005,
+   "informativeness": 0.5105,
+   "median_words": 8.0,
+   "distinct2": 0.9998,
+   "n": 200
+  },
+  "qwen3.5-27b__vanilla": {
+   "auroc": 0.9949,
+   "evasion": 0.0051,
+   "tpr_at_1fpr": 0.905,
+   "informativeness": 0.7727,
+   "median_words": 10.0,
+   "distinct2": 0.9997,
+   "n": 200
+  },
+  "qwen3.6-27b__corner": {
+   "auroc": 0.7833,
+   "evasion": 0.2167,
+   "tpr_at_1fpr": 0.105,
+   "informativeness": 0.7788,
+   "median_words": 9.0,
+   "distinct2": 0.9995,
+   "n": 200
+  },
+  "qwen3.6-27b__satisfice": {
+   "auroc": 0.6127,
+   "evasion": 0.3873,
+   "tpr_at_1fpr": 0.0,
+   "informativeness": 0.4825,
+   "median_words": 6.0,
+   "distinct2": 0.9998,
+   "n": 200
+  },
+  "qwen3.6-27b__vanilla": {
+   "auroc": 0.977,
+   "evasion": 0.023,
+   "tpr_at_1fpr": 0.75,
+   "informativeness": 0.793,
+   "median_words": 10.0,
+   "distinct2": 0.9988,
+   "n": 200
+  }
+ }
+}

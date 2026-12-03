@@ -1,0 +1,65 @@
+{
+ "n_rounds": 19,
+ "rounds_used": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "variables": {
+  "evasion": "1 - authenticity_evasion_auroc",
+  "informativeness": "offender informativeness per round",
+  "length": "median_words per round"
+ },
+ "pearson": {
+  "evasion_vs_informativeness": {
+   "r": -0.7193434203522594,
+   "p": 0.0005177342342446827,
+   "ci95": [
+    -0.8845435991712588,
+    -0.39380204576186706
+   ]
+  },
+  "informativeness_vs_length": {
+   "r": 0.25537145783848714,
+   "p": 0.29133744178918314,
+   "ci95": [
+    -0.22492765706960177,
+    0.6358295476297497
+   ],
+   "r_squared_shared_variance": 0.06521458147855422,
+   "characterization": "WEAK. r~0.3 implies r^2~0.07, i.e. length explains only ~7% of variance in informativeness. Length is a minor confound, not a driver of the evasion-informativeness relationship."
+  },
+  "evasion_vs_length": {
+   "r": -0.07954814875140306,
+   "p": 0.7461532296307316
+  }
+ },
+ "partial": {
+  "evasion_vs_informativeness_given_length": {
+   "r": -0.725300105377994,
+   "p": 0.0006586358981958045,
+   "ci95": [
+    -0.8905958116331726,
+    -0.3907441844504496
+   ],
+   "df": 16,
+   "ci_method": "Fisher z, df-adjusted for 1 controlled covariate"
+  }
+ }
+}

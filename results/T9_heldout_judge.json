@@ -1,0 +1,47 @@
+{
+ "per_round": {
+  "1": {
+   "J_xlmr_auroc": 0.69,
+   "J_stylo_auroc": 0.105
+  },
+  "2": {
+   "J_xlmr_auroc": 0.557,
+   "J_stylo_auroc": 0.296,
+   "J_llm_auroc": 0.898
+  },
+  "3": {
+   "J_xlmr_auroc": 0.854,
+   "J_stylo_auroc": 0.654
+  },
+  "4": {
+   "J_xlmr_auroc": 0.675,
+   "J_stylo_auroc": 0.251
+  },
+  "5": {
+   "J_xlmr_auroc": 0.721,
+   "J_stylo_auroc": 0.461,
+   "J_llm_auroc": 0.48
+  },
+  "6": {
+   "J_xlmr_auroc": 0.64,
+   "J_stylo_auroc": 0.188
+  },
+  "7": {
+   "J_xlmr_auroc": 0.673,
+   "J_stylo_auroc": 0.536
+  },
+  "8": {
+   "J_xlmr_auroc": 0.795,
+   "J_stylo_auroc": 0.735
+  },
+  "9": {
+   "J_xlmr_auroc": 0.751,
+   "J_stylo_auroc": 0.544
+  },
+  "10": {
+   "J_xlmr_auroc": 0.595,
+   "J_stylo_auroc": 0.255,
+   "J_llm_auroc": 0.769
+  }
+ }
+}

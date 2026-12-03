@@ -1,0 +1,42 @@
+# NOTE: these are the early defaults of the framework. The runs behind the paper used the
+# settings in scripts/pipeline/r2_coevolve.sh and Table A2 of the paper's appendix.
+# Framework / loop / RL hyperparameters.
+# Values marked SWEEP are starting points, not validated constants (DESIGN_RL.md).
+
+loop:
+  rounds: 2            # early default; the paper's runs used up to 20 rounds
+  mode: rl            # quick | rl
+
+defender:
+  backbone: roberta-base          # Round-0 bake-off: roberta-base vs microsoft/deberta-v3-base
+  max_length: 256
+  epochs: 3
+  lr: 2.0e-5                       # SWEEP
+  batch_size: 16
+  # in-reward ensemble members (held-IN); keep DISJOINT from held-out transfer set
+  reward_ensemble: [stylometric, tfidf]
+  reward_ensemble_weights: [0.5, 0.5]
+
+offender:
+  base_model: Qwen/Qwen3-4B-Instruct-2507   # pinned checkpoint (naming has drifted)
+  lora_rank: 32                   # SWEEP
+  group_size: 8                   # GRPO group (SWEEP)
+  lr: 2.8e-4                      # SWEEP
+  kl_beta: 0.05                   # mandatory KL; periodically reset reference (SWEEP)
+  eps_low: 0.2                    # DAPO Clip-Higher
+  eps_high: 0.28                  # SWEEP — entropy-collapse insurance, not a transplant
+  max_prompt_len: 512
+  max_completion_len: 128
+  steps_per_round: 200            # SWEEP
+
+reward:
+  alpha: 1.0                      # weight on z(R_det) — fool the detector
+  beta: 0.1                       # weight on z(R_sem) — semantic-fidelity floor
+  embedder: intfloat/e5-large-v2
+  # R_quality / VADER gate intentionally DROPPED (unvalidated constants, audited out)
+
+eval:
+  length_bucket_edges: [50, 150]  # short<=50, medium 51-150, long>150 words
+  null_margin: 0.02               # RL must beat DIPPER evasion by >this in AUROC
+  metrics: [auroc, tpr_at_1fpr, tpr_at_5fpr]
+  headline: worst_case_held_out_short_tpr_at_1fpr

@@ -1,0 +1,31 @@
+{
+ "Binoculars": {
+  "vs_generators_sanity": {
+   "auroc": 0.488,
+   "tpr_at_1fpr": 0.01
+  },
+  "vs_offender": {
+   "auroc": 0.4999,
+   "tpr_at_1fpr": 0.01
+  }
+ },
+ "Fast-DetectGPT": {
+  "vs_generators_sanity": {
+   "auroc": 0.508,
+   "tpr_at_1fpr": 0.0067
+  },
+  "vs_offender": {
+   "auroc": 0.4721,
+   "tpr_at_1fpr": 0.0167
+  }
+ },
+ "models": {
+  "observer": "meta-llama/Llama-3.2-1B-Instruct",
+  "performer": "meta-llama/Llama-3.2-3B-Instruct"
+ },
+ "n": {
+  "human": 292,
+  "generator": 300,
+  "offender": 300
+ }
+}

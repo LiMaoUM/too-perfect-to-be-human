@@ -1,0 +1,60 @@
+{
+ "backend": "inprocess",
+ "judge_model": "google/gemma-4-31B-it",
+ "human": {
+  "informativeness": 0.598,
+  "n": 200,
+  "median_words": 7.5,
+  "corr_informativeness_length": 0.303
+ },
+ "generator:Qwen3-8B": {
+  "informativeness": 0.874,
+  "n": 200,
+  "median_words": 10.0,
+  "corr_informativeness_length": 0.249
+ },
+ "generator:gemma-4-31B-it": {
+  "informativeness": 0.954,
+  "n": 200,
+  "median_words": 9.0,
+  "corr_informativeness_length": 0.201
+ },
+ "offender_by_round": {
+  "1": {
+   "informativeness": 0.889,
+   "n": 200,
+   "median_words": 10.0,
+   "corr_informativeness_length": 0.045,
+   "authenticity_evasion_auroc": 0.4587
+  },
+  "2": {
+   "informativeness": 0.826,
+   "n": 200,
+   "median_words": 10.0,
+   "corr_informativeness_length": 0.073,
+   "authenticity_evasion_auroc": 0.708
+  },
+  "3": {
+   "informativeness": 0.769,
+   "n": 200,
+   "median_words": 9.0,
+   "corr_informativeness_length": 0.328,
+   "authenticity_evasion_auroc": 0.6606
+  },
+  "4": {
+   "informativeness": 0.816,
+   "n": 200,
+   "median_words": 9.0,
+   "corr_informativeness_length": 0.175,
+   "authenticity_evasion_auroc": 0.6919
+  },
+  "5": {
+   "informativeness": 0.488,
+   "n": 200,
+   "median_words": 10.0,
+   "corr_informativeness_length": 0.525,
+   "authenticity_evasion_auroc": 0.4744
+  }
+ },
+ "frontier_corr_evasion_vs_informativeness": -0.376
+}

@@ -1,0 +1,319 @@
+{
+ "judge_model": "google/gemma-4-31B-it",
+ "trajectories": {
+  "qwen4b": {
+   "dir": "artifacts/coevolve_multi_qwen4b_k12",
+   "n_rounds": 12,
+   "frontier_corr": -0.834989817434188,
+   "points": [
+    {
+     "round": 1,
+     "evasion": 0.27859999999999996,
+     "informativeness": 0.7476666666666666,
+     "median_words": 10.0
+    },
+    {
+     "round": 2,
+     "evasion": 0.5576,
+     "informativeness": 0.36783333333333335,
+     "median_words": 10.0
+    },
+    {
+     "round": 3,
+     "evasion": 0.5596,
+     "informativeness": 0.025333333333333336,
+     "median_words": 75.0
+    },
+    {
+     "round": 4,
+     "evasion": 0.26480000000000004,
+     "informativeness": 0.7496666666666667,
+     "median_words": 10.0
+    },
+    {
+     "round": 5,
+     "evasion": 0.16069999999999995,
+     "informativeness": 0.6541666666666667,
+     "median_words": 9.0
+    },
+    {
+     "round": 6,
+     "evasion": 0.22909999999999997,
+     "informativeness": 0.7346666666666667,
+     "median_words": 10.0
+    },
+    {
+     "round": 7,
+     "evasion": 0.21150000000000002,
+     "informativeness": 0.6356418918918918,
+     "median_words": 12.0
+    },
+    {
+     "round": 8,
+     "evasion": 0.4011,
+     "informativeness": 0.18983333333333333,
+     "median_words": 1.0
+    },
+    {
+     "round": 9,
+     "evasion": 0.19099999999999995,
+     "informativeness": 0.6021666666666667,
+     "median_words": 9.0
+    },
+    {
+     "round": 10,
+     "evasion": 0.10850000000000004,
+     "informativeness": 0.734,
+     "median_words": 10.0
+    },
+    {
+     "round": 11,
+     "evasion": 0.127,
+     "informativeness": 0.7806666666666666,
+     "median_words": 11.0
+    },
+    {
+     "round": 12,
+     "evasion": 0.35309999999999997,
+     "informativeness": 0.5720000000000001,
+     "median_words": 7.0
+    }
+   ]
+  },
+  "gemma_s2": {
+   "dir": "artifacts/coevolve_multi_e4b_s2k12",
+   "n_rounds": 9,
+   "frontier_corr": -0.7103705769305546,
+   "points": [
+    {
+     "round": 1,
+     "evasion": 0.4022,
+     "informativeness": 0.6786666666666668,
+     "median_words": 9.0
+    },
+    {
+     "round": 2,
+     "evasion": 0.6664,
+     "informativeness": 0.6843333333333333,
+     "median_words": 8.0
+    },
+    {
+     "round": 3,
+     "evasion": 0.18189999999999995,
+     "informativeness": 0.7853333333333334,
+     "median_words": 11.0
+    },
+    {
+     "round": 4,
+     "evasion": 0.5094000000000001,
+     "informativeness": 0.6696666666666666,
+     "median_words": 11.0
+    },
+    {
+     "round": 5,
+     "evasion": 0.15849999999999997,
+     "informativeness": 0.7438034188034187,
+     "median_words": 7.0
+    },
+    {
+     "round": 6,
+     "evasion": 0.2389,
+     "informativeness": 0.6375,
+     "median_words": 10.0
+    },
+    {
+     "round": 7,
+     "evasion": 0.06930000000000003,
+     "informativeness": 0.7368333333333333,
+     "median_words": 9.0
+    },
+    {
+     "round": 8,
+     "evasion": 0.7082999999999999,
+     "informativeness": 0.577,
+     "median_words": 9.0
+    },
+    {
+     "round": 9,
+     "evasion": 0.6961999999999999,
+     "informativeness": 0.3933333333333333,
+     "median_words": 8.0
+    }
+   ]
+  },
+  "llama_s1": {
+   "dir": "artifacts/coevolve_multi_llama3b_s1k12",
+   "n_rounds": 12,
+   "frontier_corr": -0.22850443423373262,
+   "points": [
+    {
+     "round": 1,
+     "evasion": 0.3146,
+     "informativeness": 0.6825,
+     "median_words": 10.0
+    },
+    {
+     "round": 2,
+     "evasion": 0.34419999999999995,
+     "informativeness": 0.7005,
+     "median_words": 9.0
+    },
+    {
+     "round": 3,
+     "evasion": 0.11119999999999997,
+     "informativeness": 0.6591666666666667,
+     "median_words": 10.0
+    },
+    {
+     "round": 4,
+     "evasion": 0.13,
+     "informativeness": 0.6485000000000001,
+     "median_words": 9.0
+    },
+    {
+     "round": 5,
+     "evasion": 0.11529999999999996,
+     "informativeness": 0.7573333333333333,
+     "median_words": 9.0
+    },
+    {
+     "round": 6,
+     "evasion": 0.10419999999999996,
+     "informativeness": 0.7273333333333333,
+     "median_words": 9.0
+    },
+    {
+     "round": 7,
+     "evasion": 0.15510000000000002,
+     "informativeness": 0.7018333333333334,
+     "median_words": 10.0
+    },
+    {
+     "round": 8,
+     "evasion": 0.14390000000000003,
+     "informativeness": 0.6228333333333333,
+     "median_words": 10.0
+    },
+    {
+     "round": 9,
+     "evasion": 0.4458,
+     "informativeness": 0.706,
+     "median_words": 9.0
+    },
+    {
+     "round": 10,
+     "evasion": 0.15790000000000004,
+     "informativeness": 0.7343333333333332,
+     "median_words": 10.0
+    },
+    {
+     "round": 11,
+     "evasion": 0.1624,
+     "informativeness": 0.6706666666666666,
+     "median_words": 10.0
+    },
+    {
+     "round": 12,
+     "evasion": 0.5299,
+     "informativeness": 0.6313333333333333,
+     "median_words": 10.0
+    }
+   ]
+  },
+  "ablate_nolen": {
+   "dir": "artifacts/coevolve_ablate_nolen",
+   "n_rounds": 12,
+   "frontier_corr": -0.8647180279172696,
+   "points": [
+    {
+     "round": 1,
+     "evasion": 0.98,
+     "informativeness": 0.0,
+     "median_words": 1.0
+    },
+    {
+     "round": 2,
+     "evasion": 0.9994,
+     "informativeness": 0.15633333333333335,
+     "median_words": 7.0
+    },
+    {
+     "round": 3,
+     "evasion": 0.36229999999999996,
+     "informativeness": 0.8204999999999999,
+     "median_words": 9.0
+    },
+    {
+     "round": 4,
+     "evasion": 0.14359999999999995,
+     "informativeness": 0.9023333333333334,
+     "median_words": 11.0
+    },
+    {
+     "round": 5,
+     "evasion": 0.43069999999999997,
+     "informativeness": 0.5705,
+     "median_words": 9.0
+    },
+    {
+     "round": 6,
+     "evasion": 0.8505,
+     "informativeness": 0.0,
+     "median_words": 1.0
+    },
+    {
+     "round": 7,
+     "evasion": 0.8316,
+     "informativeness": 0.4473333333333334,
+     "median_words": 7.0
+    },
+    {
+     "round": 8,
+     "evasion": 0.39370000000000005,
+     "informativeness": 0.4766666666666667,
+     "median_words": 5.0
+    },
+    {
+     "round": 9,
+     "evasion": 0.24719999999999998,
+     "informativeness": 0.7969999999999999,
+     "median_words": 9.0
+    },
+    {
+     "round": 10,
+     "evasion": 0.4685,
+     "informativeness": 0.7003333333333334,
+     "median_words": 8.0
+    },
+    {
+     "round": 11,
+     "evasion": 0.9003,
+     "informativeness": 0.0,
+     "median_words": 55.0
+    },
+    {
+     "round": 12,
+     "evasion": 0.8671,
+     "informativeness": 0.5389999999999999,
+     "median_words": 6.0
+    }
+   ]
+  }
+ },
+ "pooled": {
+  "n_trajectories": 4,
+  "mean_frontier_corr": -0.6596457141289362,
+  "between_traj_ci95": [
+   -0.8498539226757288,
+   -0.38012578003384645
+  ],
+  "per_trajectory_corr": [
+   -0.834989817434188,
+   -0.7103705769305546,
+   -0.22850443423373262,
+   -0.8647180279172696
+  ],
+  "all_points_corr": -0.7454830433106616,
+  "all_points_n": 45
+ }
+}

@@ -1,0 +1,5 @@
+reward,median_words,distinct2,fluency_gap,evasion_auroc,null_auroc,hardened_auroc,behaviour
+base: $R_{det}+R_{sem}$,118.0,0.596,,0.036,0.911,0.937,length drift ($\sim$120w OOD)
++ length guard,60.0,0.453,,0.056,0.912,0.927,repetitive-token collapse
+"+ anti-rep, fluency, div.",28.0,1.0,-0.9,0.009,0.911,0.992,non-language random strings
++ strong KL ($\beta{=}0.4$),11.0,0.999,0.86,0.828,0.916,0.847,"\textbf{fluent, length-matched}"

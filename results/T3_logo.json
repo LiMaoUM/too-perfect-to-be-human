@@ -1,0 +1,56 @@
+{
+ "stylometric": {
+  "per_generator": {
+   "Qwen3-8B": {
+    "short_auroc": 0.9145189803556337,
+    "short_tpr1": 0.06493506493506493,
+    "overall_auroc": 0.8982908327481273
+   },
+   "Qwen3.6-27B": {
+    "short_auroc": 0.8556929563300197,
+    "short_tpr1": 0.08737864077669903,
+    "overall_auroc": 0.8812179355883272
+   },
+   "gemma-4-31B-it": {
+    "short_auroc": 0.9245272586126083,
+    "short_tpr1": 0.04595588235294118,
+    "overall_auroc": 0.9145164003979399
+   },
+   "gpt-oss-20b": {
+    "short_auroc": 0.9032231588666793,
+    "short_tpr1": 0.3090128755364807,
+    "overall_auroc": 0.8990070322935492
+   }
+  },
+  "worst_case_short_auroc": 0.8556929563300197,
+  "mean_short_auroc": 0.8994905885412352,
+  "worst_case_short_tpr_at_1fpr": 0.04595588235294118
+ },
+ "tfidf": {
+  "per_generator": {
+   "Qwen3-8B": {
+    "short_auroc": 0.9640830616926234,
+    "short_tpr1": 0.5974025974025974,
+    "overall_auroc": 0.9684751970193508
+   },
+   "Qwen3.6-27B": {
+    "short_auroc": 0.9610323753529572,
+    "short_tpr1": 0.596116504854369,
+    "overall_auroc": 0.9743573706694757
+   },
+   "gemma-4-31B-it": {
+    "short_auroc": 0.9765841047574408,
+    "short_tpr1": 0.6029411764705882,
+    "overall_auroc": 0.9817654689450688
+   },
+   "gpt-oss-20b": {
+    "short_auroc": 0.9448412359147101,
+    "short_tpr1": 0.5,
+    "overall_auroc": 0.9578360310101882
+   }
+  },
+  "worst_case_short_auroc": 0.9448412359147101,
+  "mean_short_auroc": 0.9616351944294329,
+  "worst_case_short_tpr_at_1fpr": 0.5
+ }
+}

@@ -1,0 +1,32 @@
+[project]
+name = "redteam-survey"
+version = "0.1.0"
+description = "Adversarial red-team framework (Generators / Offender / Defender) for detecting LLM-generated open-ended survey responses. Local-only generation; no data leaves the host."
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "scikit-learn>=1.3",
+    "pyyaml>=6.0",
+    "openpyxl>=3.1",
+    "pyarrow>=14.0",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+]
+
+# Heavy / optional extras kept out of the base install so the data + defender
+# pipeline runs on CPU in seconds. Install per-step with `uv run --extra ...`.
+[project.optional-dependencies]
+gen = ["torch>=2.1", "transformers>=4.40", "accelerate>=0.30", "sentencepiece",
+       "pillow"]  # pillow: multimodal-config models (gemma-4) load a processor needing PIL
+offender = ["torch>=2.1", "transformers>=4.40", "trl>=0.11", "peft>=0.11",
+            "accelerate>=0.30", "sentence-transformers>=3.0", "datasets>=2.19",
+            "pillow"]  # ditto — lets gemma-4 E4B/etc. train as GRPO offenders
+defender = ["torch>=2.1", "transformers>=4.40", "accelerate>=0.30", "datasets>=2.19"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/redteam"]

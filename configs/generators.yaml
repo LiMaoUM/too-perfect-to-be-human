@@ -1,0 +1,48 @@
+# NOTE: these are the early defaults of the framework. The runs behind the paper used the
+# settings in scripts/pipeline/r2_coevolve.sh and Table A2 of the paper's appendix.
+# The Generators pool — frozen, local, open-weight, deliberately cross-family
+# (so leave-one-generator-out tests measure real transfer, not within-family
+# memorization). All resolved from the local HF cache; nothing is downloaded at
+# run time and no text leaves the host.
+#
+# `held_out: true` reserves a generator for transfer eval only (never in Round-0
+# training negatives). Keep >=1 closed-style and >=1 distinct lineage held out.
+
+# Recent (2025-2026) open-weight instruct models, distinct families. bf16, each
+# fits one 80GB H100. Gemma-4 / Mistral-3 ship multimodal configs → loaded via
+# the image-text-to-text fallback in generators._load_causal_lm (text-only gen).
+pool:
+  - id: Qwen/Qwen3.6-27B                       # Alibaba (newest Qwen)
+    family: qwen
+    held_out: false
+    max_new_tokens: 160
+  - id: openai/gpt-oss-20b                      # OpenAI open model (reasoning → more tokens)
+    family: gpt-oss
+    held_out: false
+    max_new_tokens: 320
+  - id: google/gemma-4-31B-it                   # Google (newest Gemma)
+    family: gemma
+    held_out: true
+    max_new_tokens: 160
+  - id: mistralai/Ministral-3-14B-Instruct-2512 # Mistral (Dec 2025)
+    family: mistral
+    held_out: false
+    max_new_tokens: 160
+  - id: Qwen/Qwen3-8B                            # Alibaba (smaller, fast)
+    family: qwen3
+    held_out: false
+    max_new_tokens: 160
+
+# Heavier held-out options in cache (need FP8/multi-GPU): Qwen/Qwen3.5-27B,
+# nvidia/Llama-3.3-70B-Instruct-FP8, RedHatAI/Llama-4-Scout-17B-16E-FP8,
+# openai/gpt-oss-120b, Qwen/Qwen3-Next-80B-A3B-Instruct-FP8.
+
+generation:
+  temperature: 0.9
+  top_p: 0.95
+  max_new_tokens: 200
+  batch_size: 32          # 27-31B models use ~55GB on an 80GB H100; room for larger batch
+  dtype: bfloat16
+  # length control: target length per response sampled from the empirical human
+  # word-count distribution (avoids the length confound the premise check found).
+  length_match_human: true

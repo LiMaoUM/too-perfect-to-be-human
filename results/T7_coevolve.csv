@@ -1,0 +1,5 @@
+offender,round,defender_base_auroc,evasion_auroc,heldout_evasion_auroc,hardened_auroc,offender_median_words,offender_distinct2
+Qwen3-4B,1,0.999,0.648,0.418,0.998,10.0,0.998
+Qwen3-4B,2,0.999,0.837,0.785,0.994,11.0,0.998
+Qwen3-8B,1,0.999,0.986,0.909,0.999,10.0,0.999
+Qwen3-8B,2,0.999,0.999,0.911,1.0,11.0,0.999

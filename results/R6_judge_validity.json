@@ -1,0 +1,19 @@
+{
+ "judge_model": "google/gemma-4-31B-it",
+ "n_scored": 750,
+ "raw_corr": {
+  "length": 0.224,
+  "n_content": 0.239,
+  "frac_content": 0.061,
+  "ttr": -0.03,
+  "nums": 0.057,
+  "caps": 0.244
+ },
+ "partial_corr_controlling_length": {
+  "n_content": 0.086,
+  "frac_content": 0.083,
+  "ttr": 0.101,
+  "nums": -0.031,
+  "caps": 0.151
+ }
+}

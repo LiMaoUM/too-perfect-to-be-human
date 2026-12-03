@@ -1,0 +1,1559 @@
+{
+ "n_human": 8543,
+ "n_generator": 3595,
+ "missing_judge": 0,
+ "informativeness_by_group": {
+  "human": 0.6425553084396582,
+  "generator": 0.8567454798331016,
+  "human_by_program": {
+   "gesis": 0.456,
+   "smartphone": 0.656,
+   "srh5": 0.7
+  },
+  "generator_by_program": {
+   "gesis": 0.915,
+   "smartphone": 0.838
+  },
+  "human_quartiles": {
+   "0.25": 0.2,
+   "0.5": 0.85,
+   "0.75": 1.0
+  },
+  "human_frac_at_or_below_0.3": 0.30902493269343323,
+  "generator_frac_at_or_below_0.3": 0.04339360222531293
+ },
+ "thresholds_1pct_fpr": {
+  "stylometric": 0.9283499333684497,
+  "tfidf": 0.7268160949374204
+ },
+ "n_human_calibration": 4213,
+ "n_human_eval": 4330,
+ "rules": {
+  "stylometric": {
+   "tpr_vanilla_generators": 0.16884561891515995,
+   "fpr_by_human_informativeness_quartile": {
+    "Q1 low": 0.0083,
+    "Q2": 0.0055,
+    "Q3": 0.0139,
+    "Q4 high": 0.0157
+   },
+   "fpr_by_len_band": {
+    "1-4": 0.0098,
+    "5-10": 0.0155,
+    "11-20": 0.009,
+    "21+": 0.0028
+   },
+   "tau_0.3": {
+    "A": {
+     "human_retention": 0.9891,
+     "generator_retention": 0.8312,
+     "p_human_given_retained_at_10pct_bots": 0.9146,
+     "mean_words_full": 12.65,
+     "mean_words_kept": 12.66,
+     "composition": {
+      "corpus": {
+       "srh5": {
+        "share_full": 0.442,
+        "share_kept": 0.441,
+        "retention": 0.987
+       },
+       "smartphone": {
+        "share_full": 0.399,
+        "share_kept": 0.399,
+        "retention": 0.988
+       },
+       "gesis": {
+        "share_full": 0.159,
+        "share_kept": 0.161,
+        "retention": 0.997
+       }
+      },
+      "age_band": {
+       "30-49": {
+        "share_full": 0.416,
+        "share_kept": 0.417,
+        "retention": 0.992
+       },
+       "50-64": {
+        "share_full": 0.275,
+        "share_kept": 0.275,
+        "retention": 0.99
+       },
+       "18-29": {
+        "share_full": 0.253,
+        "share_kept": 0.252,
+        "retention": 0.984
+       },
+       "65+": {
+        "share_full": 0.056,
+        "share_kept": 0.056,
+        "retention": 0.988
+       }
+      },
+      "education": {
+       "no higher education": {
+        "share_full": 0.412,
+        "share_kept": 0.412,
+        "retention": 0.989
+       },
+       "higher education": {
+        "share_full": 0.189,
+        "share_kept": 0.19,
+        "retention": 0.99
+       },
+       "College graduate": {
+        "share_full": 0.144,
+        "share_kept": 0.145,
+        "retention": 0.992
+       },
+       "Postgraduate": {
+        "share_full": 0.101,
+        "share_kept": 0.1,
+        "retention": 0.984
+       },
+       "Some college": {
+        "share_full": 0.088,
+        "share_kept": 0.088,
+        "retention": 0.989
+       },
+       "High school graduate or equivalent (for example GED)": {
+        "share_full": 0.051,
+        "share_kept": 0.051,
+        "retention": 0.986
+       },
+       "Post high school training other than college (vocational or technical)": {
+        "share_full": 0.014,
+        "share_kept": 0.014,
+        "retention": 0.984
+       },
+       "Less than high school": {
+        "share_full": 0.001,
+        "share_kept": 0.001,
+        "retention": 1.0
+       }
+      },
+      "sex": {
+       "female": {
+        "share_full": 0.519,
+        "share_kept": 0.52,
+        "retention": 0.992
+       },
+       "male": {
+        "share_full": 0.481,
+        "share_kept": 0.48,
+        "retention": 0.987
+       }
+      },
+      "len_band": {
+       "5-10": {
+        "share_full": 0.343,
+        "share_kept": 0.341,
+        "retention": 0.984
+       },
+       "11-20": {
+        "share_full": 0.257,
+        "share_kept": 0.258,
+        "retention": 0.991
+       },
+       "1-4": {
+        "share_full": 0.236,
+        "share_kept": 0.236,
+        "retention": 0.99
+       },
+       "21+": {
+        "share_full": 0.164,
+        "share_kept": 0.166,
+        "retention": 0.997
+       }
+      }
+     }
+    },
+    "I": {
+     "human_retention": 0.7441,
+     "generator_retention": 0.9764,
+     "p_human_given_retained_at_10pct_bots": 0.8728,
+     "mean_words_full": 12.65,
+     "mean_words_kept": 13.54,
+     "composition": {
+      "corpus": {
+       "srh5": {
+        "share_full": 0.442,
+        "share_kept": 0.476,
+        "retention": 0.803
+       },
+       "smartphone": {
+        "share_full": 0.399,
+        "share_kept": 0.412,
+        "retention": 0.767
+       },
+       "gesis": {
+        "share_full": 0.159,
+        "share_kept": 0.112,
+        "retention": 0.523
+       }
+      },
+      "age_band": {
+       "30-49": {
+        "share_full": 0.416,
+        "share_kept": 0.407,
+        "retention": 0.728
+       },
+       "50-64": {
+        "share_full": 0.275,
+        "share_kept": 0.286,
+        "retention": 0.775
+       },
+       "18-29": {
+        "share_full": 0.253,
+        "share_kept": 0.248,
+        "retention": 0.73
+       },
+       "65+": {
+        "share_full": 0.056,
+        "share_kept": 0.058,
+        "retention": 0.777
+       }
+      },
+      "education": {
+       "no higher education": {
+        "share_full": 0.412,
+        "share_kept": 0.412,
+        "retention": 0.744
+       },
+       "higher education": {
+        "share_full": 0.189,
+        "share_kept": 0.177,
+        "retention": 0.696
+       },
+       "College graduate": {
+        "share_full": 0.144,
+        "share_kept": 0.15,
+        "retention": 0.772
+       },
+       "Postgraduate": {
+        "share_full": 0.101,
+        "share_kept": 0.11,
+        "retention": 0.816
+       },
+       "Some college": {
+        "share_full": 0.088,
+        "share_kept": 0.087,
+        "retention": 0.739
+       },
+       "High school graduate or equivalent (for example GED)": {
+        "share_full": 0.051,
+        "share_kept": 0.049,
+        "retention": 0.71
+       },
+       "Post high school training other than college (vocational or technical)": {
+        "share_full": 0.014,
+        "share_kept": 0.015,
+        "retention": 0.77
+       },
+       "Less than high school": {
+        "share_full": 0.001,
+        "share_kept": 0.0,
+        "retention": 0.333
+       }
+      },
+      "sex": {
+       "female": {
+        "share_full": 0.519,
+        "share_kept": 0.515,
+        "retention": 0.723
+       },
+       "male": {
+        "share_full": 0.481,
+        "share_kept": 0.485,
+        "retention": 0.735
+       }
+      },
+      "len_band": {
+       "5-10": {
+        "share_full": 0.343,
+        "share_kept": 0.346,
+        "retention": 0.753
+       },
+       "11-20": {
+        "share_full": 0.257,
+        "share_kept": 0.292,
+        "retention": 0.845
+       },
+       "1-4": {
+        "share_full": 0.236,
+        "share_kept": 0.176,
+        "retention": 0.557
+       },
+       "21+": {
+        "share_full": 0.164,
+        "share_kept": 0.186,
+        "retention": 0.841
+       }
+      }
+     }
+    },
+    "J": {
+     "human_retention": 0.7353,
+     "generator_retention": 0.81,
+     "p_human_given_retained_at_10pct_bots": 0.891,
+     "mean_words_full": 12.65,
+     "mean_words_kept": 13.59,
+     "composition": {
+      "corpus": {
+       "srh5": {
+        "share_full": 0.442,
+        "share_kept": 0.476,
+        "retention": 0.792
+       },
+       "smartphone": {
+        "share_full": 0.399,
+        "share_kept": 0.411,
+        "retention": 0.757
+       },
+       "gesis": {
+        "share_full": 0.159,
+        "share_kept": 0.113,
+        "retention": 0.523
+       }
+      },
+      "age_band": {
+       "30-49": {
+        "share_full": 0.416,
+        "share_kept": 0.408,
+        "retention": 0.721
+       },
+       "50-64": {
+        "share_full": 0.275,
+        "share_kept": 0.287,
+        "retention": 0.767
+       },
+       "18-29": {
+        "share_full": 0.253,
+        "share_kept": 0.247,
+        "retention": 0.718
+       },
+       "65+": {
+        "share_full": 0.056,
+        "share_kept": 0.058,
+        "retention": 0.764
+       }
+      },
+      "education": {
+       "no higher education": {
+        "share_full": 0.412,
+        "share_kept": 0.412,
+        "retention": 0.735
+       },
+       "higher education": {
+        "share_full": 0.189,
+        "share_kept": 0.178,
+        "retention": 0.69
+       },
+       "College graduate": {
+        "share_full": 0.144,
+        "share_kept": 0.151,
+        "retention": 0.768
+       },
+       "Postgraduate": {
+        "share_full": 0.101,
+        "share_kept": 0.109,
+        "retention": 0.8
+       },
+       "Some college": {
+        "share_full": 0.088,
+        "share_kept": 0.087,
+        "retention": 0.729
+       },
+       "High school graduate or equivalent (for example GED)": {
+        "share_full": 0.051,
+        "share_kept": 0.048,
+        "retention": 0.697
+       },
+       "Post high school training other than college (vocational or technical)": {
+        "share_full": 0.014,
+        "share_kept": 0.014,
+        "retention": 0.754
+       },
+       "Less than high school": {
+        "share_full": 0.001,
+        "share_kept": 0.0,
+        "retention": 0.333
+       }
+      },
+      "sex": {
+       "female": {
+        "share_full": 0.519,
+        "share_kept": 0.517,
+        "retention": 0.718
+       },
+       "male": {
+        "share_full": 0.481,
+        "share_kept": 0.483,
+        "retention": 0.724
+       }
+      },
+      "len_band": {
+       "5-10": {
+        "share_full": 0.343,
+        "share_kept": 0.344,
+        "retention": 0.739
+       },
+       "11-20": {
+        "share_full": 0.257,
+        "share_kept": 0.292,
+        "retention": 0.837
+       },
+       "1-4": {
+        "share_full": 0.236,
+        "share_kept": 0.176,
+        "retention": 0.549
+       },
+       "21+": {
+        "share_full": 0.164,
+        "share_kept": 0.188,
+        "retention": 0.84
+       }
+      }
+     }
+    }
+   },
+   "tau_0.5": {
+    "A": {
+     "human_retention": 0.9891,
+     "generator_retention": 0.8312,
+     "p_human_given_retained_at_10pct_bots": 0.9146,
+     "mean_words_full": 12.65,
+     "mean_words_kept": 12.66,
+     "composition": {
+      "corpus": {
+       "srh5": {
+        "share_full": 0.442,
+        "share_kept": 0.441,
+        "retention": 0.987
+       },
+       "smartphone": {
+        "share_full": 0.399,
+        "share_kept": 0.399,
+        "retention": 0.988
+       },
+       "gesis": {
+        "share_full": 0.159,
+        "share_kept": 0.161,
+        "retention": 0.997
+       }
+      },
+      "age_band": {
+       "30-49": {
+        "share_full": 0.416,
+        "share_kept": 0.417,
+        "retention": 0.992
+       },
+       "50-64": {
+        "share_full": 0.275,
+        "share_kept": 0.275,
+        "retention": 0.99
+       },
+       "18-29": {
+        "share_full": 0.253,
+        "share_kept": 0.252,
+        "retention": 0.984
+       },
+       "65+": {
+        "share_full": 0.056,
+        "share_kept": 0.056,
+        "retention": 0.988
+       }
+      },
+      "education": {
+       "no higher education": {
+        "share_full": 0.412,
+        "share_kept": 0.412,
+        "retention": 0.989
+       },
+       "higher education": {
+        "share_full": 0.189,
+        "share_kept": 0.19,
+        "retention": 0.99
+       },
+       "College graduate": {
+        "share_full": 0.144,
+        "share_kept": 0.145,
+        "retention": 0.992
+       },
+       "Postgraduate": {
+        "share_full": 0.101,
+        "share_kept": 0.1,
+        "retention": 0.984
+       },
+       "Some college": {
+        "share_full": 0.088,
+        "share_kept": 0.088,
+        "retention": 0.989
+       },
+       "High school graduate or equivalent (for example GED)": {
+        "share_full": 0.051,
+        "share_kept": 0.051,
+        "retention": 0.986
+       },
+       "Post high school training other than college (vocational or technical)": {
+        "share_full": 0.014,
+        "share_kept": 0.014,
+        "retention": 0.984
+       },
+       "Less than high school": {
+        "share_full": 0.001,
+        "share_kept": 0.001,
+        "retention": 1.0
+       }
+      },
+      "sex": {
+       "female": {
+        "share_full": 0.519,
+        "share_kept": 0.52,
+        "retention": 0.992
+       },
+       "male": {
+        "share_full": 0.481,
+        "share_kept": 0.48,
+        "retention": 0.987
+       }
+      },
+      "len_band": {
+       "5-10": {
+        "share_full": 0.343,
+        "share_kept": 0.341,
+        "retention": 0.984
+       },
+       "11-20": {
+        "share_full": 0.257,
+        "share_kept": 0.258,
+        "retention": 0.991
+       },
+       "1-4": {
+        "share_full": 0.236,
+        "share_kept": 0.236,
+        "retention": 0.99
+       },
+       "21+": {
+        "share_full": 0.164,
+        "share_kept": 0.166,
+        "retention": 0.997
+       }
+      }
+     }
+    },
+    "I": {
+     "human_retention": 0.6573,
+     "generator_retention": 0.9182,
+     "p_human_given_retained_at_10pct_bots": 0.8656,
+     "mean_words_full": 12.65,
+     "mean_words_kept": 13.82,
+     "composition": {
+      "corpus": {
+       "srh5": {
+        "share_full": 0.442,
+        "share_kept": 0.487,
+        "retention": 0.724
+       },
+       "smartphone": {
+        "share_full": 0.399,
+        "share_kept": 0.403,
+        "retention": 0.663
+       },
+       "gesis": {
+        "share_full": 0.159,
+        "share_kept": 0.111,
+        "retention": 0.457
+       }
+      },
+      "age_band": {
+       "30-49": {
+        "share_full": 0.416,
+        "share_kept": 0.409,
+        "retention": 0.646
+       },
+       "50-64": {
+        "share_full": 0.275,
+        "share_kept": 0.283,
+        "retention": 0.676
+       },
+       "18-29": {
+        "share_full": 0.253,
+        "share_kept": 0.249,
+        "retention": 0.646
+       },
+       "65+": {
+        "share_full": 0.056,
+        "share_kept": 0.059,
+        "retention": 0.698
+       }
+      },
+      "education": {
+       "no higher education": {
+        "share_full": 0.412,
+        "share_kept": 0.42,
+        "retention": 0.67
+       },
+       "higher education": {
+        "share_full": 0.189,
+        "share_kept": 0.178,
+        "retention": 0.618
+       },
+       "College graduate": {
+        "share_full": 0.144,
+        "share_kept": 0.148,
+        "retention": 0.676
+       },
+       "Postgraduate": {
+        "share_full": 0.101,
+        "share_kept": 0.108,
+        "retention": 0.708
+       },
+       "Some college": {
+        "share_full": 0.088,
+        "share_kept": 0.085,
+        "retention": 0.639
+       },
+       "High school graduate or equivalent (for example GED)": {
+        "share_full": 0.051,
+        "share_kept": 0.046,
+        "retention": 0.597
+       },
+       "Post high school training other than college (vocational or technical)": {
+        "share_full": 0.014,
+        "share_kept": 0.013,
+        "retention": 0.623
+       },
+       "Less than high school": {
+        "share_full": 0.001,
+        "share_kept": 0.0,
+        "retention": 0.0
+       }
+      },
+      "sex": {
+       "female": {
+        "share_full": 0.519,
+        "share_kept": 0.514,
+        "retention": 0.647
+       },
+       "male": {
+        "share_full": 0.481,
+        "share_kept": 0.486,
+        "retention": 0.66
+       }
+      },
+      "len_band": {
+       "5-10": {
+        "share_full": 0.343,
+        "share_kept": 0.341,
+        "retention": 0.656
+       },
+       "11-20": {
+        "share_full": 0.257,
+        "share_kept": 0.302,
+        "retention": 0.773
+       },
+       "1-4": {
+        "share_full": 0.236,
+        "share_kept": 0.165,
+        "retention": 0.461
+       },
+       "21+": {
+        "share_full": 0.164,
+        "share_kept": 0.191,
+        "retention": 0.765
+       }
+      }
+     }
+    },
+    "J": {
+     "human_retention": 0.6485,
+     "generator_retention": 0.7663,
+     "p_human_given_retained_at_10pct_bots": 0.8839,
+     "mean_words_full": 12.65,
+     "mean_words_kept": 13.88,
+     "composition": {
+      "corpus": {
+       "srh5": {
+        "share_full": 0.442,
+        "share_kept": 0.486,
+        "retention": 0.714
+       },
+       "smartphone": {
+        "share_full": 0.399,
+        "share_kept": 0.402,
+        "retention": 0.653
+       },
+       "gesis": {
+        "share_full": 0.159,
+        "share_kept": 0.112,
+        "retention": 0.457
+       }
+      },
+      "age_band": {
+       "30-49": {
+        "share_full": 0.416,
+        "share_kept": 0.41,
+        "retention": 0.639
+       },
+       "50-64": {
+        "share_full": 0.275,
+        "share_kept": 0.284,
+        "retention": 0.669
+       },
+       "18-29": {
+        "share_full": 0.253,
+        "share_kept": 0.247,
+        "retention": 0.634
+       },
+       "65+": {
+        "share_full": 0.056,
+        "share_kept": 0.059,
+        "retention": 0.686
+       }
+      },
+      "education": {
+       "no higher education": {
+        "share_full": 0.412,
+        "share_kept": 0.42,
+        "retention": 0.661
+       },
+       "higher education": {
+        "share_full": 0.189,
+        "share_kept": 0.179,
+        "retention": 0.612
+       },
+       "College graduate": {
+        "share_full": 0.144,
+        "share_kept": 0.149,
+        "retention": 0.671
+       },
+       "Postgraduate": {
+        "share_full": 0.101,
+        "share_kept": 0.107,
+        "retention": 0.692
+       },
+       "Some college": {
+        "share_full": 0.088,
+        "share_kept": 0.085,
+        "retention": 0.629
+       },
+       "High school graduate or equivalent (for example GED)": {
+        "share_full": 0.051,
+        "share_kept": 0.046,
+        "retention": 0.584
+       },
+       "Post high school training other than college (vocational or technical)": {
+        "share_full": 0.014,
+        "share_kept": 0.013,
+        "retention": 0.607
+       },
+       "Less than high school": {
+        "share_full": 0.001,
+        "share_kept": 0.0,
+        "retention": 0.0
+       }
+      },
+      "sex": {
+       "female": {
+        "share_full": 0.519,
+        "share_kept": 0.516,
+        "retention": 0.642
+       },
+       "male": {
+        "share_full": 0.481,
+        "share_kept": 0.484,
+        "retention": 0.649
+       }
+      },
+      "len_band": {
+       "5-10": {
+        "share_full": 0.343,
+        "share_kept": 0.339,
+        "retention": 0.642
+       },
+       "11-20": {
+        "share_full": 0.257,
+        "share_kept": 0.303,
+        "retention": 0.765
+       },
+       "1-4": {
+        "share_full": 0.236,
+        "share_kept": 0.165,
+        "retention": 0.453
+       },
+       "21+": {
+        "share_full": 0.164,
+        "share_kept": 0.193,
+        "retention": 0.764
+       }
+      }
+     }
+    }
+   }
+  },
+  "tfidf": {
+   "tpr_vanilla_generators": 0.850904033379694,
+   "fpr_by_human_informativeness_quartile": {
+    "Q1 low": 0.012,
+    "Q2": 0.012,
+    "Q3": 0.0166,
+    "Q4 high": 0.0185
+   },
+   "fpr_by_len_band": {
+    "1-4": 0.0225,
+    "5-10": 0.0216,
+    "11-20": 0.0072,
+    "21+": 0.0014
+   },
+   "tau_0.3": {
+    "A": {
+     "human_retention": 0.9852,
+     "generator_retention": 0.1491,
+     "p_human_given_retained_at_10pct_bots": 0.9835,
+     "mean_words_full": 12.65,
+     "mean_words_kept": 12.74,
+     "composition": {
+      "corpus": {
+       "srh5": {
+        "share_full": 0.442,
+        "share_kept": 0.444,
+        "retention": 0.992
+       },
+       "smartphone": {
+        "share_full": 0.399,
+        "share_kept": 0.397,
+        "retention": 0.98
+       },
+       "gesis": {
+        "share_full": 0.159,
+        "share_kept": 0.158,
+        "retention": 0.98
+       }
+      },
+      "age_band": {
+       "30-49": {
+        "share_full": 0.416,
+        "share_kept": 0.416,
+        "retention": 0.984
+       },
+       "50-64": {
+        "share_full": 0.275,
+        "share_kept": 0.275,
+        "retention": 0.985
+       },
+       "18-29": {
+        "share_full": 0.253,
+        "share_kept": 0.253,
+        "retention": 0.985
+       },
+       "65+": {
+        "share_full": 0.056,
+        "share_kept": 0.057,
+        "retention": 0.996
+       }
+      },
+      "education": {
+       "no higher education": {
+        "share_full": 0.412,
+        "share_kept": 0.414,
+        "retention": 0.99
+       },
+       "higher education": {
+        "share_full": 0.189,
+        "share_kept": 0.189,
+        "retention": 0.985
+       },
+       "College graduate": {
+        "share_full": 0.144,
+        "share_kept": 0.143,
+        "retention": 0.976
+       },
+       "Postgraduate": {
+        "share_full": 0.101,
+        "share_kept": 0.099,
+        "retention": 0.975
+       },
+       "Some college": {
+        "share_full": 0.088,
+        "share_kept": 0.088,
+        "retention": 0.987
+       },
+       "High school graduate or equivalent (for example GED)": {
+        "share_full": 0.051,
+        "share_kept": 0.051,
+        "retention": 0.991
+       },
+       "Post high school training other than college (vocational or technical)": {
+        "share_full": 0.014,
+        "share_kept": 0.014,
+        "retention": 1.0
+       },
+       "Less than high school": {
+        "share_full": 0.001,
+        "share_kept": 0.0,
+        "retention": 0.667
+       }
+      },
+      "sex": {
+       "female": {
+        "share_full": 0.519,
+        "share_kept": 0.52,
+        "retention": 0.99
+       },
+       "male": {
+        "share_full": 0.481,
+        "share_kept": 0.48,
+        "retention": 0.986
+       }
+      },
+      "len_band": {
+       "5-10": {
+        "share_full": 0.343,
+        "share_kept": 0.34,
+        "retention": 0.978
+       },
+       "11-20": {
+        "share_full": 0.257,
+        "share_kept": 0.259,
+        "retention": 0.993
+       },
+       "1-4": {
+        "share_full": 0.236,
+        "share_kept": 0.234,
+        "retention": 0.977
+       },
+       "21+": {
+        "share_full": 0.164,
+        "share_kept": 0.167,
+        "retention": 0.999
+       }
+      }
+     }
+    },
+    "I": {
+     "human_retention": 0.7441,
+     "generator_retention": 0.9764,
+     "p_human_given_retained_at_10pct_bots": 0.8728,
+     "mean_words_full": 12.65,
+     "mean_words_kept": 13.54,
+     "composition": {
+      "corpus": {
+       "srh5": {
+        "share_full": 0.442,
+        "share_kept": 0.476,
+        "retention": 0.803
+       },
+       "smartphone": {
+        "share_full": 0.399,
+        "share_kept": 0.412,
+        "retention": 0.767
+       },
+       "gesis": {
+        "share_full": 0.159,
+        "share_kept": 0.112,
+        "retention": 0.523
+       }
+      },
+      "age_band": {
+       "30-49": {
+        "share_full": 0.416,
+        "share_kept": 0.407,
+        "retention": 0.728
+       },
+       "50-64": {
+        "share_full": 0.275,
+        "share_kept": 0.286,
+        "retention": 0.775
+       },
+       "18-29": {
+        "share_full": 0.253,
+        "share_kept": 0.248,
+        "retention": 0.73
+       },
+       "65+": {
+        "share_full": 0.056,
+        "share_kept": 0.058,
+        "retention": 0.777
+       }
+      },
+      "education": {
+       "no higher education": {
+        "share_full": 0.412,
+        "share_kept": 0.412,
+        "retention": 0.744
+       },
+       "higher education": {
+        "share_full": 0.189,
+        "share_kept": 0.177,
+        "retention": 0.696
+       },
+       "College graduate": {
+        "share_full": 0.144,
+        "share_kept": 0.15,
+        "retention": 0.772
+       },
+       "Postgraduate": {
+        "share_full": 0.101,
+        "share_kept": 0.11,
+        "retention": 0.816
+       },
+       "Some college": {
+        "share_full": 0.088,
+        "share_kept": 0.087,
+        "retention": 0.739
+       },
+       "High school graduate or equivalent (for example GED)": {
+        "share_full": 0.051,
+        "share_kept": 0.049,
+        "retention": 0.71
+       },
+       "Post high school training other than college (vocational or technical)": {
+        "share_full": 0.014,
+        "share_kept": 0.015,
+        "retention": 0.77
+       },
+       "Less than high school": {
+        "share_full": 0.001,
+        "share_kept": 0.0,
+        "retention": 0.333
+       }
+      },
+      "sex": {
+       "female": {
+        "share_full": 0.519,
+        "share_kept": 0.515,
+        "retention": 0.723
+       },
+       "male": {
+        "share_full": 0.481,
+        "share_kept": 0.485,
+        "retention": 0.735
+       }
+      },
+      "len_band": {
+       "5-10": {
+        "share_full": 0.343,
+        "share_kept": 0.346,
+        "retention": 0.753
+       },
+       "11-20": {
+        "share_full": 0.257,
+        "share_kept": 0.292,
+        "retention": 0.845
+       },
+       "1-4": {
+        "share_full": 0.236,
+        "share_kept": 0.176,
+        "retention": 0.557
+       },
+       "21+": {
+        "share_full": 0.164,
+        "share_kept": 0.186,
+        "retention": 0.841
+       }
+      }
+     }
+    },
+    "J": {
+     "human_retention": 0.7326,
+     "generator_retention": 0.1396,
+     "p_human_given_retained_at_10pct_bots": 0.9793,
+     "mean_words_full": 12.65,
+     "mean_words_kept": 13.63,
+     "composition": {
+      "corpus": {
+       "srh5": {
+        "share_full": 0.442,
+        "share_kept": 0.481,
+        "retention": 0.798
+       },
+       "smartphone": {
+        "share_full": 0.399,
+        "share_kept": 0.409,
+        "retention": 0.751
+       },
+       "gesis": {
+        "share_full": 0.159,
+        "share_kept": 0.11,
+        "retention": 0.506
+       }
+      },
+      "age_band": {
+       "30-49": {
+        "share_full": 0.416,
+        "share_kept": 0.406,
+        "retention": 0.715
+       },
+       "50-64": {
+        "share_full": 0.275,
+        "share_kept": 0.287,
+        "retention": 0.764
+       },
+       "18-29": {
+        "share_full": 0.253,
+        "share_kept": 0.248,
+        "retention": 0.719
+       },
+       "65+": {
+        "share_full": 0.056,
+        "share_kept": 0.059,
+        "retention": 0.773
+       }
+      },
+      "education": {
+       "no higher education": {
+        "share_full": 0.412,
+        "share_kept": 0.415,
+        "retention": 0.738
+       },
+       "higher education": {
+        "share_full": 0.189,
+        "share_kept": 0.177,
+        "retention": 0.684
+       },
+       "College graduate": {
+        "share_full": 0.144,
+        "share_kept": 0.148,
+        "retention": 0.752
+       },
+       "Postgraduate": {
+        "share_full": 0.101,
+        "share_kept": 0.109,
+        "retention": 0.791
+       },
+       "Some college": {
+        "share_full": 0.088,
+        "share_kept": 0.088,
+        "retention": 0.732
+       },
+       "High school graduate or equivalent (for example GED)": {
+        "share_full": 0.051,
+        "share_kept": 0.049,
+        "retention": 0.706
+       },
+       "Post high school training other than college (vocational or technical)": {
+        "share_full": 0.014,
+        "share_kept": 0.015,
+        "retention": 0.77
+       },
+       "Less than high school": {
+        "share_full": 0.001,
+        "share_kept": 0.0,
+        "retention": 0.0
+       }
+      },
+      "sex": {
+       "female": {
+        "share_full": 0.519,
+        "share_kept": 0.514,
+        "retention": 0.714
+       },
+       "male": {
+        "share_full": 0.481,
+        "share_kept": 0.486,
+        "retention": 0.728
+       }
+      },
+      "len_band": {
+       "5-10": {
+        "share_full": 0.343,
+        "share_kept": 0.343,
+        "retention": 0.734
+       },
+       "11-20": {
+        "share_full": 0.257,
+        "share_kept": 0.294,
+        "retention": 0.838
+       },
+       "1-4": {
+        "share_full": 0.236,
+        "share_kept": 0.175,
+        "retention": 0.544
+       },
+       "21+": {
+        "share_full": 0.164,
+        "share_kept": 0.188,
+        "retention": 0.84
+       }
+      }
+     }
+    }
+   },
+   "tau_0.5": {
+    "A": {
+     "human_retention": 0.9852,
+     "generator_retention": 0.1491,
+     "p_human_given_retained_at_10pct_bots": 0.9835,
+     "mean_words_full": 12.65,
+     "mean_words_kept": 12.74,
+     "composition": {
+      "corpus": {
+       "srh5": {
+        "share_full": 0.442,
+        "share_kept": 0.444,
+        "retention": 0.992
+       },
+       "smartphone": {
+        "share_full": 0.399,
+        "share_kept": 0.397,
+        "retention": 0.98
+       },
+       "gesis": {
+        "share_full": 0.159,
+        "share_kept": 0.158,
+        "retention": 0.98
+       }
+      },
+      "age_band": {
+       "30-49": {
+        "share_full": 0.416,
+        "share_kept": 0.416,
+        "retention": 0.984
+       },
+       "50-64": {
+        "share_full": 0.275,
+        "share_kept": 0.275,
+        "retention": 0.985
+       },
+       "18-29": {
+        "share_full": 0.253,
+        "share_kept": 0.253,
+        "retention": 0.985
+       },
+       "65+": {
+        "share_full": 0.056,
+        "share_kept": 0.057,
+        "retention": 0.996
+       }
+      },
+      "education": {
+       "no higher education": {
+        "share_full": 0.412,
+        "share_kept": 0.414,
+        "retention": 0.99
+       },
+       "higher education": {
+        "share_full": 0.189,
+        "share_kept": 0.189,
+        "retention": 0.985
+       },
+       "College graduate": {
+        "share_full": 0.144,
+        "share_kept": 0.143,
+        "retention": 0.976
+       },
+       "Postgraduate": {
+        "share_full": 0.101,
+        "share_kept": 0.099,
+        "retention": 0.975
+       },
+       "Some college": {
+        "share_full": 0.088,
+        "share_kept": 0.088,
+        "retention": 0.987
+       },
+       "High school graduate or equivalent (for example GED)": {
+        "share_full": 0.051,
+        "share_kept": 0.051,
+        "retention": 0.991
+       },
+       "Post high school training other than college (vocational or technical)": {
+        "share_full": 0.014,
+        "share_kept": 0.014,
+        "retention": 1.0
+       },
+       "Less than high school": {
+        "share_full": 0.001,
+        "share_kept": 0.0,
+        "retention": 0.667
+       }
+      },
+      "sex": {
+       "female": {
+        "share_full": 0.519,
+        "share_kept": 0.52,
+        "retention": 0.99
+       },
+       "male": {
+        "share_full": 0.481,
+        "share_kept": 0.48,
+        "retention": 0.986
+       }
+      },
+      "len_band": {
+       "5-10": {
+        "share_full": 0.343,
+        "share_kept": 0.34,
+        "retention": 0.978
+       },
+       "11-20": {
+        "share_full": 0.257,
+        "share_kept": 0.259,
+        "retention": 0.993
+       },
+       "1-4": {
+        "share_full": 0.236,
+        "share_kept": 0.234,
+        "retention": 0.977
+       },
+       "21+": {
+        "share_full": 0.164,
+        "share_kept": 0.167,
+        "retention": 0.999
+       }
+      }
+     }
+    },
+    "I": {
+     "human_retention": 0.6573,
+     "generator_retention": 0.9182,
+     "p_human_given_retained_at_10pct_bots": 0.8656,
+     "mean_words_full": 12.65,
+     "mean_words_kept": 13.82,
+     "composition": {
+      "corpus": {
+       "srh5": {
+        "share_full": 0.442,
+        "share_kept": 0.487,
+        "retention": 0.724
+       },
+       "smartphone": {
+        "share_full": 0.399,
+        "share_kept": 0.403,
+        "retention": 0.663
+       },
+       "gesis": {
+        "share_full": 0.159,
+        "share_kept": 0.111,
+        "retention": 0.457
+       }
+      },
+      "age_band": {
+       "30-49": {
+        "share_full": 0.416,
+        "share_kept": 0.409,
+        "retention": 0.646
+       },
+       "50-64": {
+        "share_full": 0.275,
+        "share_kept": 0.283,
+        "retention": 0.676
+       },
+       "18-29": {
+        "share_full": 0.253,
+        "share_kept": 0.249,
+        "retention": 0.646
+       },
+       "65+": {
+        "share_full": 0.056,
+        "share_kept": 0.059,
+        "retention": 0.698
+       }
+      },
+      "education": {
+       "no higher education": {
+        "share_full": 0.412,
+        "share_kept": 0.42,
+        "retention": 0.67
+       },
+       "higher education": {
+        "share_full": 0.189,
+        "share_kept": 0.178,
+        "retention": 0.618
+       },
+       "College graduate": {
+        "share_full": 0.144,
+        "share_kept": 0.148,
+        "retention": 0.676
+       },
+       "Postgraduate": {
+        "share_full": 0.101,
+        "share_kept": 0.108,
+        "retention": 0.708
+       },
+       "Some college": {
+        "share_full": 0.088,
+        "share_kept": 0.085,
+        "retention": 0.639
+       },
+       "High school graduate or equivalent (for example GED)": {
+        "share_full": 0.051,
+        "share_kept": 0.046,
+        "retention": 0.597
+       },
+       "Post high school training other than college (vocational or technical)": {
+        "share_full": 0.014,
+        "share_kept": 0.013,
+        "retention": 0.623
+       },
+       "Less than high school": {
+        "share_full": 0.001,
+        "share_kept": 0.0,
+        "retention": 0.0
+       }
+      },
+      "sex": {
+       "female": {
+        "share_full": 0.519,
+        "share_kept": 0.514,
+        "retention": 0.647
+       },
+       "male": {
+        "share_full": 0.481,
+        "share_kept": 0.486,
+        "retention": 0.66
+       }
+      },
+      "len_band": {
+       "5-10": {
+        "share_full": 0.343,
+        "share_kept": 0.341,
+        "retention": 0.656
+       },
+       "11-20": {
+        "share_full": 0.257,
+        "share_kept": 0.302,
+        "retention": 0.773
+       },
+       "1-4": {
+        "share_full": 0.236,
+        "share_kept": 0.165,
+        "retention": 0.461
+       },
+       "21+": {
+        "share_full": 0.164,
+        "share_kept": 0.191,
+        "retention": 0.765
+       }
+      }
+     }
+    },
+    "J": {
+     "human_retention": 0.6467,
+     "generator_retention": 0.1285,
+     "p_human_given_retained_at_10pct_bots": 0.9784,
+     "mean_words_full": 12.65,
+     "mean_words_kept": 13.92,
+     "composition": {
+      "corpus": {
+       "srh5": {
+        "share_full": 0.442,
+        "share_kept": 0.492,
+        "retention": 0.721
+       },
+       "smartphone": {
+        "share_full": 0.399,
+        "share_kept": 0.4,
+        "retention": 0.648
+       },
+       "gesis": {
+        "share_full": 0.159,
+        "share_kept": 0.108,
+        "retention": 0.439
+       }
+      },
+      "age_band": {
+       "30-49": {
+        "share_full": 0.416,
+        "share_kept": 0.408,
+        "retention": 0.634
+       },
+       "50-64": {
+        "share_full": 0.275,
+        "share_kept": 0.284,
+        "retention": 0.667
+       },
+       "18-29": {
+        "share_full": 0.253,
+        "share_kept": 0.248,
+        "retention": 0.635
+       },
+       "65+": {
+        "share_full": 0.056,
+        "share_kept": 0.06,
+        "retention": 0.694
+       }
+      },
+      "education": {
+       "no higher education": {
+        "share_full": 0.412,
+        "share_kept": 0.424,
+        "retention": 0.665
+       },
+       "higher education": {
+        "share_full": 0.189,
+        "share_kept": 0.177,
+        "retention": 0.606
+       },
+       "College graduate": {
+        "share_full": 0.144,
+        "share_kept": 0.147,
+        "retention": 0.657
+       },
+       "Postgraduate": {
+        "share_full": 0.101,
+        "share_kept": 0.106,
+        "retention": 0.683
+       },
+       "Some college": {
+        "share_full": 0.088,
+        "share_kept": 0.086,
+        "retention": 0.632
+       },
+       "High school graduate or equivalent (for example GED)": {
+        "share_full": 0.051,
+        "share_kept": 0.047,
+        "retention": 0.593
+       },
+       "Post high school training other than college (vocational or technical)": {
+        "share_full": 0.014,
+        "share_kept": 0.014,
+        "retention": 0.623
+       },
+       "Less than high school": {
+        "share_full": 0.001,
+        "share_kept": 0.0,
+        "retention": 0.0
+       }
+      },
+      "sex": {
+       "female": {
+        "share_full": 0.519,
+        "share_kept": 0.513,
+        "retention": 0.639
+       },
+       "male": {
+        "share_full": 0.481,
+        "share_kept": 0.487,
+        "retention": 0.653
+       }
+      },
+      "len_band": {
+       "5-10": {
+        "share_full": 0.343,
+        "share_kept": 0.338,
+        "retention": 0.639
+       },
+       "11-20": {
+        "share_full": 0.257,
+        "share_kept": 0.304,
+        "retention": 0.766
+       },
+       "1-4": {
+        "share_full": 0.236,
+        "share_kept": 0.163,
+        "retention": 0.448
+       },
+       "21+": {
+        "share_full": 0.164,
+        "share_kept": 0.194,
+        "retention": 0.764
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

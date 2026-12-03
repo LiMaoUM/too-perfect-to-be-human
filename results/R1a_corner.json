@@ -1,0 +1,339 @@
+{
+ "corner_definition": {
+  "informativeness_min": 0.62,
+  "evasion_min": 0.65,
+  "auroc_max": 0.35
+ },
+ "A_frontier_points": [
+  {
+   "round": 1,
+   "informativeness": 0.626,
+   "evasion": 0.428,
+   "auroc": 0.572,
+   "in_corner": false
+  },
+  {
+   "round": 2,
+   "informativeness": 0.701,
+   "evasion": 0.2792,
+   "auroc": 0.7208,
+   "in_corner": false
+  },
+  {
+   "round": 3,
+   "informativeness": 0.477,
+   "evasion": 0.3749,
+   "auroc": 0.6251,
+   "in_corner": false
+  },
+  {
+   "round": 4,
+   "informativeness": 0.725,
+   "evasion": 0.5795,
+   "auroc": 0.4205,
+   "in_corner": false
+  },
+  {
+   "round": 6,
+   "informativeness": 0.73,
+   "evasion": 0.2523,
+   "auroc": 0.7477,
+   "in_corner": false
+  },
+  {
+   "round": 7,
+   "informativeness": 0.69,
+   "evasion": 0.1629,
+   "auroc": 0.8371,
+   "in_corner": false
+  },
+  {
+   "round": 8,
+   "informativeness": 0.733,
+   "evasion": 0.5678,
+   "auroc": 0.4322,
+   "in_corner": false
+  },
+  {
+   "round": 9,
+   "informativeness": 0.418,
+   "evasion": 0.7642,
+   "auroc": 0.2358,
+   "in_corner": false
+  },
+  {
+   "round": 10,
+   "informativeness": 0.384,
+   "evasion": 0.8713,
+   "auroc": 0.1287,
+   "in_corner": false
+  },
+  {
+   "round": 11,
+   "informativeness": 0.838,
+   "evasion": 0.1998,
+   "auroc": 0.8002,
+   "in_corner": false
+  },
+  {
+   "round": 12,
+   "informativeness": 0.611,
+   "evasion": 0.4599,
+   "auroc": 0.5401,
+   "in_corner": false
+  },
+  {
+   "round": 13,
+   "informativeness": 0.761,
+   "evasion": 0.1461,
+   "auroc": 0.8539,
+   "in_corner": false
+  },
+  {
+   "round": 14,
+   "informativeness": 0.512,
+   "evasion": 0.7761,
+   "auroc": 0.2239,
+   "in_corner": false
+  },
+  {
+   "round": 15,
+   "informativeness": 0.495,
+   "evasion": 0.5182,
+   "auroc": 0.4818,
+   "in_corner": false
+  },
+  {
+   "round": 16,
+   "informativeness": 0.748,
+   "evasion": 0.5018,
+   "auroc": 0.4982,
+   "in_corner": false
+  },
+  {
+   "round": 17,
+   "informativeness": 0.788,
+   "evasion": 0.2154,
+   "auroc": 0.7846,
+   "in_corner": false
+  },
+  {
+   "round": 18,
+   "informativeness": 0.588,
+   "evasion": 0.2657,
+   "auroc": 0.7343,
+   "in_corner": false
+  },
+  {
+   "round": 19,
+   "informativeness": 0.719,
+   "evasion": 0.2045,
+   "auroc": 0.7955,
+   "in_corner": false
+  },
+  {
+   "round": 20,
+   "informativeness": 0.47,
+   "evasion": 0.6301,
+   "auroc": 0.3699,
+   "in_corner": false
+  }
+ ],
+ "B_joint_points": [
+  {
+   "run": "e4b",
+   "round": 1,
+   "informativeness": 0.889,
+   "evasion": 0.5413,
+   "auroc": 0.4587,
+   "inf_source": "heldout_T12",
+   "in_corner": false,
+   "near_corner": true
+  },
+  {
+   "run": "e4b",
+   "round": 2,
+   "informativeness": 0.826,
+   "evasion": 0.292,
+   "auroc": 0.708,
+   "inf_source": "heldout_T12",
+   "in_corner": false,
+   "near_corner": false
+  },
+  {
+   "run": "e4b",
+   "round": 3,
+   "informativeness": 0.769,
+   "evasion": 0.3394,
+   "auroc": 0.6606,
+   "inf_source": "heldout_T12",
+   "in_corner": false,
+   "near_corner": false
+  },
+  {
+   "run": "e4b",
+   "round": 4,
+   "informativeness": 0.816,
+   "evasion": 0.3081,
+   "auroc": 0.6919,
+   "inf_source": "heldout_T12",
+   "in_corner": false,
+   "near_corner": false
+  },
+  {
+   "run": "e4b",
+   "round": 5,
+   "informativeness": 0.488,
+   "evasion": 0.5256,
+   "auroc": 0.4744,
+   "inf_source": "heldout_T12",
+   "in_corner": false,
+   "near_corner": false
+  },
+  {
+   "run": "e4b_s1",
+   "round": 1,
+   "informativeness": 0.4764,
+   "evasion": 0.7456,
+   "auroc": 0.2544,
+   "inf_source": "diagnostics_E4B",
+   "in_corner": false,
+   "near_corner": false
+  },
+  {
+   "run": "e4b_s1",
+   "round": 2,
+   "informativeness": 0.6558,
+   "evasion": 0.3374,
+   "auroc": 0.6626,
+   "inf_source": "diagnostics_E4B",
+   "in_corner": false,
+   "near_corner": false
+  },
+  {
+   "run": "e4b_s1",
+   "round": 3,
+   "informativeness": 0.7594,
+   "evasion": 0.5018,
+   "auroc": 0.4982,
+   "inf_source": "diagnostics_E4B",
+   "in_corner": false,
+   "near_corner": false
+  },
+  {
+   "run": "e4b_s1",
+   "round": 4,
+   "informativeness": 0.6826,
+   "evasion": 0.1531,
+   "auroc": 0.8469,
+   "inf_source": "diagnostics_E4B",
+   "in_corner": false,
+   "near_corner": false
+  },
+  {
+   "run": "e4b_s1",
+   "round": 5,
+   "informativeness": 0.5396,
+   "evasion": 0.39,
+   "auroc": 0.61,
+   "inf_source": "diagnostics_E4B",
+   "in_corner": false,
+   "near_corner": false
+  },
+  {
+   "run": "e4b_s2",
+   "round": 1,
+   "informativeness": 0.7048,
+   "evasion": 0.348,
+   "auroc": 0.652,
+   "inf_source": "diagnostics_E4B",
+   "in_corner": false,
+   "near_corner": false
+  },
+  {
+   "run": "e4b_s2",
+   "round": 2,
+   "informativeness": 0.6366,
+   "evasion": 0.2812,
+   "auroc": 0.7188,
+   "inf_source": "diagnostics_E4B",
+   "in_corner": false,
+   "near_corner": false
+  },
+  {
+   "run": "e4b_s2",
+   "round": 3,
+   "informativeness": 0.6162,
+   "evasion": 0.5742,
+   "auroc": 0.4258,
+   "inf_source": "diagnostics_E4B",
+   "in_corner": false,
+   "near_corner": false
+  },
+  {
+   "run": "e4b_s2",
+   "round": 4,
+   "informativeness": 0.7118,
+   "evasion": 0.1299,
+   "auroc": 0.8701,
+   "inf_source": "diagnostics_E4B",
+   "in_corner": false,
+   "near_corner": false
+  },
+  {
+   "run": "e4b_s2",
+   "round": 5,
+   "informativeness": 0.6958,
+   "evasion": 0.1164,
+   "auroc": 0.8836,
+   "inf_source": "diagnostics_E4B",
+   "in_corner": false,
+   "near_corner": false
+  }
+ ],
+ "A_summary": {
+  "n": 19,
+  "n_in_corner": 0,
+  "informativeness_range": [
+   0.384,
+   0.838
+  ],
+  "evasion_range": [
+   0.1461,
+   0.8713
+  ],
+  "corr_evasion_vs_informativeness": -0.7193
+ },
+ "B_summary": {
+  "n": 15,
+  "n_in_corner": 0,
+  "n_soft_margin_near_corner": 1,
+  "n_in_target_window_inf_0.6_0.76_ev_0.54_0.75": 1,
+  "n_encroaching_inf_ge_0.6_and_ev_ge_0.5": 3,
+  "informativeness_range": [
+   0.4764,
+   0.889
+  ],
+  "evasion_range": [
+   0.1164,
+   0.7456
+  ],
+  "informativeness_median": 0.6958,
+  "evasion_median": 0.3394
+ },
+ "corner_approach": {
+  "A_min_dist_to_corner": 0.0705,
+  "B_min_dist_to_corner": 0.0759,
+  "A_max_informativeness_at_evasion_ge_0.5": {
+   "round": 16,
+   "informativeness": 0.748,
+   "evasion": 0.5018
+  },
+  "B_max_informativeness_at_evasion_ge_0.5": {
+   "run": "e4b",
+   "round": 1,
+   "informativeness": 0.889,
+   "evasion": 0.5413
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "detector": "retrieval: max E5 cosine to generator-pool DB",
+ "db_size": 2100,
+ "threshold_1pct_fpr": 0.9478,
+ "vs_generators_heldout": {
+  "auroc": 0.9442,
+  "tpr_at_1fpr": 0.59,
+  "n": 300
+ },
+ "vs_offender": {
+  "auroc": 0.51,
+  "tpr_at_1fpr": 0.0192,
+  "n": 4742
+ },
+ "offender_dir": "artifacts/coevolve_multi_e4b_k20"
+}

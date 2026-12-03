@@ -1,0 +1,6 @@
+grp,n,median_words,mean_words
+Qwen3-8B,960,11.0,15.32
+Qwen3.6-27B,960,10.0,14.03
+gemma-4-31B-it,960,9.0,12.72
+gpt-oss-20b,715,8.0,9.42
+human,8543,9.0,12.58

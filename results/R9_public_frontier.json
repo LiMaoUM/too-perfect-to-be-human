@@ -1,0 +1,27 @@
+{
+  "corpus": "Zhang-Xu-Alvero (public; closed models)",
+  "n_questions": 3,
+  "informativeness_0_1": {
+    "human": 0.33,
+    "closed_llm": 0.267,
+    "local_vanilla": 0.652,
+    "local_satisfice": 0.203
+  },
+  "median_words": {
+    "human": 11.0,
+    "closed_llm": 172.0,
+    "local_vanilla": 14.0,
+    "local_satisfice": 8.0
+  },
+  "evasion_1_minus_auroc": {
+    "local_vanilla": 0.064,
+    "local_satisfice": 0.212
+  },
+  "evasion_split": {
+    "train_humans": 302,
+    "train_vanilla": 90,
+    "test_humans": 300,
+    "test_vanilla": 90,
+    "test_satisfice": 180
+  }
+}

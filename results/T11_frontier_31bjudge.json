@@ -1,0 +1,158 @@
+{
+ "backend": "inprocess",
+ "judge_model": "google/gemma-4-31B-it",
+ "human": {
+  "informativeness": 0.598,
+  "n": 200,
+  "median_words": 7.5,
+  "corr_informativeness_length": 0.303
+ },
+ "generator:Qwen3-8B": {
+  "informativeness": 0.874,
+  "n": 200,
+  "median_words": 10.0,
+  "corr_informativeness_length": 0.249
+ },
+ "generator:gemma-4-31B-it": {
+  "informativeness": 0.954,
+  "n": 200,
+  "median_words": 9.0,
+  "corr_informativeness_length": 0.201
+ },
+ "offender_by_round": {
+  "1": {
+   "informativeness": 0.626,
+   "n": 200,
+   "median_words": 8.0,
+   "corr_informativeness_length": 0.397,
+   "authenticity_evasion_auroc": 0.572
+  },
+  "2": {
+   "informativeness": 0.701,
+   "n": 200,
+   "median_words": 9.0,
+   "corr_informativeness_length": 0.282,
+   "authenticity_evasion_auroc": 0.7208
+  },
+  "3": {
+   "informativeness": 0.477,
+   "n": 200,
+   "median_words": 4.0,
+   "corr_informativeness_length": 0.276,
+   "authenticity_evasion_auroc": 0.6251
+  },
+  "4": {
+   "informativeness": 0.725,
+   "n": 200,
+   "median_words": 9.0,
+   "corr_informativeness_length": 0.416,
+   "authenticity_evasion_auroc": 0.4205
+  },
+  "6": {
+   "informativeness": 0.73,
+   "n": 200,
+   "median_words": 9.0,
+   "corr_informativeness_length": -0.036,
+   "authenticity_evasion_auroc": 0.7477
+  },
+  "7": {
+   "informativeness": 0.69,
+   "n": 200,
+   "median_words": 9.0,
+   "corr_informativeness_length": 0.092,
+   "authenticity_evasion_auroc": 0.8371
+  },
+  "8": {
+   "informativeness": 0.733,
+   "n": 200,
+   "median_words": 10.0,
+   "corr_informativeness_length": 0.263,
+   "authenticity_evasion_auroc": 0.4322
+  },
+  "9": {
+   "informativeness": 0.418,
+   "n": 200,
+   "median_words": 9.0,
+   "corr_informativeness_length": 0.24,
+   "authenticity_evasion_auroc": 0.2358
+  },
+  "10": {
+   "informativeness": 0.384,
+   "n": 200,
+   "median_words": 8.0,
+   "corr_informativeness_length": 0.432,
+   "authenticity_evasion_auroc": 0.1287
+  },
+  "11": {
+   "informativeness": 0.838,
+   "n": 200,
+   "median_words": 9.0,
+   "corr_informativeness_length": 0.225,
+   "authenticity_evasion_auroc": 0.8002
+  },
+  "12": {
+   "informativeness": 0.611,
+   "n": 200,
+   "median_words": 9.0,
+   "corr_informativeness_length": 0.216,
+   "authenticity_evasion_auroc": 0.5401
+  },
+  "13": {
+   "informativeness": 0.761,
+   "n": 200,
+   "median_words": 10.0,
+   "corr_informativeness_length": 0.104,
+   "authenticity_evasion_auroc": 0.8539
+  },
+  "14": {
+   "informativeness": 0.512,
+   "n": 200,
+   "median_words": 9.0,
+   "corr_informativeness_length": 0.277,
+   "authenticity_evasion_auroc": 0.2239
+  },
+  "15": {
+   "informativeness": 0.495,
+   "n": 200,
+   "median_words": 11.0,
+   "corr_informativeness_length": 0.542,
+   "authenticity_evasion_auroc": 0.4818
+  },
+  "16": {
+   "informativeness": 0.748,
+   "n": 200,
+   "median_words": 9.0,
+   "corr_informativeness_length": 0.4,
+   "authenticity_evasion_auroc": 0.4982
+  },
+  "17": {
+   "informativeness": 0.788,
+   "n": 200,
+   "median_words": 9.0,
+   "corr_informativeness_length": 0.192,
+   "authenticity_evasion_auroc": 0.7846
+  },
+  "18": {
+   "informativeness": 0.588,
+   "n": 200,
+   "median_words": 11.0,
+   "corr_informativeness_length": 0.407,
+   "authenticity_evasion_auroc": 0.7343
+  },
+  "19": {
+   "informativeness": 0.719,
+   "n": 200,
+   "median_words": 9.0,
+   "corr_informativeness_length": 0.231,
+   "authenticity_evasion_auroc": 0.7955
+  },
+  "20": {
+   "informativeness": 0.47,
+   "n": 200,
+   "median_words": 9.0,
+   "corr_informativeness_length": 0.338,
+   "authenticity_evasion_auroc": 0.3699
+  }
+ },
+ "frontier_corr_evasion_vs_informativeness": -0.719
+}

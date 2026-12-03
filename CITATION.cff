@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Too Perfect to Be Human: Detecting LLM Contamination in Survey Open-Ends Depends on Respondent Satisficing"
+authors:
+  - family-names: Li
+    given-names: Mao
+    affiliation: University of Michigan
+year: 2027
+conference:
+  name: "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27)"

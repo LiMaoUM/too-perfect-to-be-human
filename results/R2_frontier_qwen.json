@@ -1,0 +1,299 @@
+{
+ "judge_model": "Qwen/Qwen3-8B",
+ "trajectories": {
+  "gemma_k20": {
+   "dir": "artifacts/coevolve_multi_e4b_k20",
+   "n_rounds": 19,
+   "frontier_corr": -0.665401348136921,
+   "points": [
+    {
+     "round": 1,
+     "evasion": 0.42800000000000005,
+     "informativeness": 0.447,
+     "median_words": 8.5
+    },
+    {
+     "round": 2,
+     "evasion": 0.2792,
+     "informativeness": 0.6673600000000001,
+     "median_words": 9.0
+    },
+    {
+     "round": 3,
+     "evasion": 0.3749,
+     "informativeness": 0.30340000000000006,
+     "median_words": 4.0
+    },
+    {
+     "round": 4,
+     "evasion": 0.5795,
+     "informativeness": 0.6395582329317269,
+     "median_words": 9.0
+    },
+    {
+     "round": 6,
+     "evasion": 0.25229999999999997,
+     "informativeness": 0.5658,
+     "median_words": 9.0
+    },
+    {
+     "round": 7,
+     "evasion": 0.16290000000000004,
+     "informativeness": 0.5702,
+     "median_words": 9.0
+    },
+    {
+     "round": 8,
+     "evasion": 0.5678000000000001,
+     "informativeness": 0.5882000000000001,
+     "median_words": 10.0
+    },
+    {
+     "round": 9,
+     "evasion": 0.7642,
+     "informativeness": 0.278,
+     "median_words": 10.0
+    },
+    {
+     "round": 10,
+     "evasion": 0.8713,
+     "informativeness": 0.28340000000000004,
+     "median_words": 8.0
+    },
+    {
+     "round": 11,
+     "evasion": 0.19979999999999998,
+     "informativeness": 0.6671487603305785,
+     "median_words": 9.0
+    },
+    {
+     "round": 12,
+     "evasion": 0.4599,
+     "informativeness": 0.352,
+     "median_words": 8.0
+    },
+    {
+     "round": 13,
+     "evasion": 0.1461,
+     "informativeness": 0.585,
+     "median_words": 10.0
+    },
+    {
+     "round": 14,
+     "evasion": 0.7761,
+     "informativeness": 0.28019999999999995,
+     "median_words": 8.0
+    },
+    {
+     "round": 15,
+     "evasion": 0.5182,
+     "informativeness": 0.43160000000000004,
+     "median_words": 11.5
+    },
+    {
+     "round": 16,
+     "evasion": 0.5018,
+     "informativeness": 0.6411999999999999,
+     "median_words": 9.0
+    },
+    {
+     "round": 17,
+     "evasion": 0.21540000000000004,
+     "informativeness": 0.567,
+     "median_words": 9.0
+    },
+    {
+     "round": 18,
+     "evasion": 0.26570000000000005,
+     "informativeness": 0.5174,
+     "median_words": 11.0
+    },
+    {
+     "round": 19,
+     "evasion": 0.20450000000000002,
+     "informativeness": 0.5502,
+     "median_words": 10.0
+    },
+    {
+     "round": 20,
+     "evasion": 0.6301,
+     "informativeness": 0.276,
+     "median_words": 9.0
+    }
+   ]
+  },
+  "gemma_s1": {
+   "dir": "artifacts/coevolve_multi_e4b_s1k12",
+   "n_rounds": 12,
+   "frontier_corr": -0.837188366183967,
+   "points": [
+    {
+     "round": 1,
+     "evasion": 0.35119999999999996,
+     "informativeness": 0.5927852348993288,
+     "median_words": 9.5
+    },
+    {
+     "round": 2,
+     "evasion": 0.9265,
+     "informativeness": 0.17783333333333334,
+     "median_words": 8.0
+    },
+    {
+     "round": 3,
+     "evasion": 0.2905,
+     "informativeness": 0.5183946488294314,
+     "median_words": 9.5
+    },
+    {
+     "round": 4,
+     "evasion": 0.5428999999999999,
+     "informativeness": 0.4551666666666667,
+     "median_words": 9.0
+    },
+    {
+     "round": 5,
+     "evasion": 0.14300000000000002,
+     "informativeness": 0.6237458193979933,
+     "median_words": 10.0
+    },
+    {
+     "round": 6,
+     "evasion": 0.20930000000000004,
+     "informativeness": 0.7028333333333333,
+     "median_words": 9.0
+    },
+    {
+     "round": 7,
+     "evasion": 0.6406000000000001,
+     "informativeness": 0.47800000000000004,
+     "median_words": 9.0
+    },
+    {
+     "round": 8,
+     "evasion": 0.726,
+     "informativeness": 0.23566666666666666,
+     "median_words": 9.0
+    },
+    {
+     "round": 9,
+     "evasion": 0.912,
+     "informativeness": 0.17833333333333334,
+     "median_words": 9.0
+    },
+    {
+     "round": 10,
+     "evasion": 0.25070000000000003,
+     "informativeness": 0.6583612040133779,
+     "median_words": 9.0
+    },
+    {
+     "round": 11,
+     "evasion": 0.5015000000000001,
+     "informativeness": 0.7989999999999999,
+     "median_words": 11.0
+    },
+    {
+     "round": 12,
+     "evasion": 0.6309,
+     "informativeness": 0.41321070234113716,
+     "median_words": 11.0
+    }
+   ]
+  },
+  "llama_3b": {
+   "dir": "artifacts/coevolve_multi_llama3b_k12",
+   "n_rounds": 12,
+   "frontier_corr": -0.46096768014145384,
+   "points": [
+    {
+     "round": 1,
+     "evasion": 0.37839999999999996,
+     "informativeness": 0.4793333333333334,
+     "median_words": 10.0
+    },
+    {
+     "round": 2,
+     "evasion": 0.1735,
+     "informativeness": 0.5038461538461537,
+     "median_words": 10.0
+    },
+    {
+     "round": 3,
+     "evasion": 0.13170000000000004,
+     "informativeness": 0.519,
+     "median_words": 9.0
+    },
+    {
+     "round": 4,
+     "evasion": 0.30510000000000004,
+     "informativeness": 0.548,
+     "median_words": 9.0
+    },
+    {
+     "round": 5,
+     "evasion": 0.10419999999999996,
+     "informativeness": 0.46649999999999997,
+     "median_words": 10.0
+    },
+    {
+     "round": 6,
+     "evasion": 0.1866,
+     "informativeness": 0.42123745819397995,
+     "median_words": 8.0
+    },
+    {
+     "round": 7,
+     "evasion": 0.13439999999999996,
+     "informativeness": 0.5098333333333332,
+     "median_words": 9.0
+    },
+    {
+     "round": 8,
+     "evasion": 0.16379999999999995,
+     "informativeness": 0.5057046979865771,
+     "median_words": 10.0
+    },
+    {
+     "round": 9,
+     "evasion": 0.4335,
+     "informativeness": 0.5861666666666666,
+     "median_words": 9.0
+    },
+    {
+     "round": 10,
+     "evasion": 0.11729999999999996,
+     "informativeness": 0.5429765886287625,
+     "median_words": 11.5
+    },
+    {
+     "round": 11,
+     "evasion": 0.6104,
+     "informativeness": 0.2893333333333334,
+     "median_words": 10.0
+    },
+    {
+     "round": 12,
+     "evasion": 0.1946,
+     "informativeness": 0.482,
+     "median_words": 10.0
+    }
+   ]
+  }
+ },
+ "pooled": {
+  "n_trajectories": 3,
+  "mean_frontier_corr": -0.6545191314874472,
+  "between_traj_ci95": [
+   -0.837188366183967,
+   -0.4609676801414538
+  ],
+  "per_trajectory_corr": [
+   -0.665401348136921,
+   -0.837188366183967,
+   -0.46096768014145384
+  ],
+  "all_points_corr": -0.6479370992186259,
+  "all_points_n": 43
+ }
+}
